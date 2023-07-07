@@ -19,7 +19,7 @@ https://babgeuleus.tistory.com/55
 
 ### 5. 주문테이블에 저장된 수량이 어느 메뉴의 수량인지 알수가 없는 이슈 해결 
 https://babgeuleus.tistory.com/58
-
+https://github.com/minsang-alt/CafeMate/issues/36
 ### 6. 이벤트 처리기가 동적으로 생성된 요소에 이벤트를 처리 못했던 이유
 https://babgeuleus.tistory.com/64
 
