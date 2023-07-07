@@ -24,3 +24,5 @@ https://babgeuleus.tistory.com/58
 https://babgeuleus.tistory.com/64
 
 
+### 7. 주문리스트 불러오기 이슈
+https://github.com/minsang-alt/CafeMate/issues/40
